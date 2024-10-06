@@ -3,3 +3,5 @@
 */package-lock.json
 
 *.env
+config.bat
+node_modules
